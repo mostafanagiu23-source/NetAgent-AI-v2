@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NetAgent local runtime files
+netagent.db
+netagent.db-journal
+dashboard_files.zip
+backup/
